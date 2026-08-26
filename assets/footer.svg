@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" width="100%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" width="900" height="250">
   <defs>
     <linearGradient id="ft-wave1" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.3"/>
@@ -100,4 +100,4 @@
   </text>
 
   <line x1="0" y1="249" x2="900" y2="249" stroke="url(#ft-line)" stroke-width="0.5" opacity="0.3"/>
-</svg>\n
+</svg>
