@@ -6,7 +6,7 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/header.svg?v=4" alt="Pavinvelan S K — Software Developer | Full-Stack | AI & Data Analysis" width="100%"/>
+<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/header.svg?v=5" alt="Pavinvelan S K — Software Developer | Full-Stack | AI & Data Analysis" width="100%"/>
 
 <br>
 
@@ -32,19 +32,19 @@
 
 <!-- ================= ANIMATED DIVIDER ================= -->
 
-<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/divider.svg?v=4" width="100%"/>
+<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/divider.svg?v=5" width="100%"/>
 
 <!-- ================= ABOUT ME — TERMINAL STYLE ================= -->
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/about-terminal.svg?v=4" alt="About Me — Terminal" width="100%"/>
+<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/about-terminal.svg?v=5" alt="About Me — Terminal" width="100%"/>
 
 </div>
 
 <!-- ================= ANIMATED DIVIDER ================= -->
 
-<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/divider.svg?v=4" width="100%"/>
+<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/divider.svg?v=5" width="100%"/>
 
 <!-- ================= WHAT I DO ================= -->
 
@@ -91,13 +91,13 @@
 
 <!-- ================= ANIMATED DIVIDER ================= -->
 
-<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/divider.svg?v=4" width="100%"/>
+<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/divider.svg?v=5" width="100%"/>
 
 <!-- ================= TECH STACK & SKILLS ================= -->
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/skills.svg?v=4" alt="Tech Stack & Skills" width="100%"/>
+<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/skills.svg?v=5" alt="Tech Stack & Skills" width="100%"/>
 
 </div>
 
@@ -125,7 +125,7 @@
 
 <!-- ================= ANIMATED DIVIDER ================= -->
 
-<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/divider.svg?v=4" width="100%"/>
+<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/divider.svg?v=5" width="100%"/>
 
 <!-- ================= EXPERIENCE ================= -->
 
@@ -172,34 +172,34 @@
 
 <!-- ================= ANIMATED DIVIDER ================= -->
 
-<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/divider.svg?v=4" width="100%"/>
+<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/divider.svg?v=5" width="100%"/>
 
 <!-- ================= FEATURED PROJECTS ================= -->
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/projects-header.svg?v=4" alt="Featured Projects" width="100%"/>
+<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/projects-header.svg?v=5" alt="Featured Projects" width="100%"/>
 
 <br><br>
 
 <!-- Project 1 -->
-<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/project-card-1.svg?v=4" alt="Smart Poultry Farm Automation" width="100%"/>
+<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/project-card-1.svg?v=5" alt="Smart Poultry Farm Automation" width="100%"/>
 
 <br><br>
 
 <!-- Project 2 -->
-<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/project-card-2.svg?v=4" alt="Ambulance Siren Detection & Smart Traffic Control" width="100%"/>
+<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/project-card-2.svg?v=5" alt="Ambulance Siren Detection & Smart Traffic Control" width="100%"/>
 
 <br><br>
 
 <!-- Project 3 -->
-<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/project-card-3.svg?v=4" alt="Vehicle Underbody & Blindspot Monitoring" width="100%"/>
+<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/project-card-3.svg?v=5" alt="Vehicle Underbody & Blindspot Monitoring" width="100%"/>
 
 </div>
 
 <!-- ================= ANIMATED DIVIDER ================= -->
 
-<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/divider.svg?v=4" width="100%"/>
+<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/divider.svg?v=5" width="100%"/>
 
 <!-- ================= EDUCATION ================= -->
 
@@ -234,7 +234,7 @@ Kongu Matric Hr. Sec. School<br>
 
 <!-- ================= ANIMATED DIVIDER ================= -->
 
-<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/divider.svg?v=4" width="100%"/>
+<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/divider.svg?v=5" width="100%"/>
 
 <!-- ================= COURSES ================= -->
 
@@ -256,13 +256,13 @@ Kongu Matric Hr. Sec. School<br>
 
 <!-- ================= ANIMATED DIVIDER ================= -->
 
-<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/divider.svg?v=4" width="100%"/>
+<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/divider.svg?v=5" width="100%"/>
 
 <!-- ================= GITHUB STATS ================= -->
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/stats-header.svg?v=4" alt="GitHub Insights" width="100%"/>
+<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/stats-header.svg?v=5" alt="GitHub Insights" width="100%"/>
 
 <br><br>
 
@@ -272,13 +272,13 @@ Kongu Matric Hr. Sec. School<br>
 
 <br><br>
 
-<img src="https://github-readme-streak-stats.herokuapp.com?user=pavinvelan&theme=tokyonight&hide_border=true&background=0D1117&ring=0EA5E9&fire=F472B6&currStreakLabel=A855F7&sideLabels=94A3B8&dates=475569" width="55%" alt="GitHub Streak"/>
+<img src="https://streak-stats.demolab.com?user=pavinvelan&theme=tokyonight&hide_border=true&background=0D1117&ring=0EA5E9&fire=F472B6&currStreakLabel=A855F7&sideLabels=94A3B8&dates=475569" width="55%" alt="GitHub Streak"/>
 
 </div>
 
 <!-- ================= ANIMATED DIVIDER ================= -->
 
-<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/divider.svg?v=4" width="100%"/>
+<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/divider.svg?v=5" width="100%"/>
 
 <!-- ================= CONTRIBUTION ACTIVITY ================= -->
 
@@ -294,7 +294,7 @@ Kongu Matric Hr. Sec. School<br>
 
 <!-- ================= ANIMATED DIVIDER ================= -->
 
-<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/divider.svg?v=4" width="100%"/>
+<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/divider.svg?v=5" width="100%"/>
 
 <!-- ================= CONNECT ================= -->
 
@@ -318,7 +318,7 @@ Kongu Matric Hr. Sec. School<br>
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/footer.svg?v=4" alt="Build. Learn. Ship. Repeat." width="100%"/>
+<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/footer.svg?v=5" alt="Build. Learn. Ship. Repeat." width="100%"/>
 
 </div>
 

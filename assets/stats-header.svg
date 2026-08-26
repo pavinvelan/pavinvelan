@@ -13,9 +13,9 @@
     </linearGradient>
     <linearGradient id="sh-line" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="transparent"/>
-      <stop offset="20%" stop-color="#22C55E" stop-opacity="0.3"/>
-      <stop offset="50%" stop-color="#0EA5E9" stop-opacity="0.2"/>
-      <stop offset="80%" stop-color="#A855F7" stop-opacity="0.3"/>
+      <stop offset="20%" stop-color="#22C55E" stop-opacity="0.4"/>
+      <stop offset="50%" stop-color="#0EA5E9" stop-opacity="0.3"/>
+      <stop offset="80%" stop-color="#A855F7" stop-opacity="0.4"/>
       <stop offset="100%" stop-color="transparent"/>
     </linearGradient>
     <filter id="sh-glow" x="-10%" y="-30%" width="120%" height="160%">
@@ -32,12 +32,14 @@
     </filter>
   </defs>
 
-  <rect x="35" y="16" width="8" height="8" rx="1" fill="#22C55E" opacity="0.3" filter="url(#sh-p-glow)">
-    <animate attributeName="opacity" values="0.15;0.5;0.15" dur="4s" repeatCount="indefinite"/>
+  <!-- Left spinning decoration -->
+  <rect x="35" y="16" width="8" height="8" rx="1" fill="#22C55E" opacity="0.4" filter="url(#sh-p-glow)">
+    <animate attributeName="opacity" values="0.2;0.6;0.2" dur="4s" repeatCount="indefinite"/>
     <animateTransform attributeName="transform" type="rotate" values="0 39 20;360 39 20" dur="10s" repeatCount="indefinite"/>
   </rect>
-  <rect x="808" y="16" width="8" height="8" rx="1" fill="#A855F7" opacity="0.3" filter="url(#sh-p-glow)">
-    <animate attributeName="opacity" values="0.15;0.5;0.15" dur="5s" repeatCount="indefinite"/>
+  <!-- Right spinning decoration -->
+  <rect x="808" y="16" width="8" height="8" rx="1" fill="#A855F7" opacity="0.4" filter="url(#sh-p-glow)">
+    <animate attributeName="opacity" values="0.2;0.6;0.2" dur="5s" repeatCount="indefinite"/>
     <animateTransform attributeName="transform" type="rotate" values="0 812 20;-360 812 20" dur="12s" repeatCount="indefinite"/>
   </rect>
 
@@ -48,8 +50,8 @@
     <animate attributeName="cy" values="12;7;12" dur="4s" repeatCount="indefinite"/>
   </circle>
 
-  <text x="375" y="28" font-family="'Segoe UI', system-ui, sans-serif" font-size="18" fill="#94A3B8" opacity="0.6">&#x1F4CA;</text>
-  <text x="450" y="30" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="20" font-weight="700" fill="url(#sh-holo)" filter="url(#sh-glow)">
+  <!-- Clean Title without overlapping emoji -->
+  <text x="450" y="30" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="20" font-weight="700" fill="url(#sh-holo)" filter="url(#sh-glow)">
     GitHub Insights
   </text>
   <line x1="300" y1="42" x2="600" y2="42" stroke="url(#sh-line)" stroke-width="0.8"/>

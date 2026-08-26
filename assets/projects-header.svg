@@ -13,9 +13,9 @@
     </linearGradient>
     <linearGradient id="ph-line" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="transparent"/>
-      <stop offset="20%" stop-color="#0EA5E9" stop-opacity="0.3"/>
-      <stop offset="50%" stop-color="#A855F7" stop-opacity="0.2"/>
-      <stop offset="80%" stop-color="#F472B6" stop-opacity="0.3"/>
+      <stop offset="20%" stop-color="#0EA5E9" stop-opacity="0.4"/>
+      <stop offset="50%" stop-color="#A855F7" stop-opacity="0.3"/>
+      <stop offset="80%" stop-color="#F472B6" stop-opacity="0.4"/>
       <stop offset="100%" stop-color="transparent"/>
     </linearGradient>
     <filter id="ph-glow" x="-10%" y="-30%" width="120%" height="160%">
@@ -32,12 +32,12 @@
     </filter>
   </defs>
 
-  <polygon points="38,20 42,12 46,20 42,28" fill="#0EA5E9" opacity="0.3" filter="url(#ph-p-glow)">
-    <animate attributeName="opacity" values="0.15;0.5;0.15" dur="4s" repeatCount="indefinite"/>
+  <polygon points="38,20 42,12 46,20 42,28" fill="#0EA5E9" opacity="0.4" filter="url(#ph-p-glow)">
+    <animate attributeName="opacity" values="0.2;0.6;0.2" dur="4s" repeatCount="indefinite"/>
     <animateTransform attributeName="transform" type="rotate" values="0 42 20;360 42 20" dur="8s" repeatCount="indefinite"/>
   </polygon>
-  <polygon points="808,20 812,12 816,20 812,28" fill="#F472B6" opacity="0.3" filter="url(#ph-p-glow)">
-    <animate attributeName="opacity" values="0.15;0.5;0.15" dur="5s" repeatCount="indefinite"/>
+  <polygon points="808,20 812,12 816,20 812,28" fill="#F472B6" opacity="0.4" filter="url(#ph-p-glow)">
+    <animate attributeName="opacity" values="0.2;0.6;0.2" dur="5s" repeatCount="indefinite"/>
     <animateTransform attributeName="transform" type="rotate" values="0 812 20;-360 812 20" dur="10s" repeatCount="indefinite"/>
   </polygon>
 
@@ -48,8 +48,7 @@
     <animate attributeName="cy" values="35;30;35" dur="4s" repeatCount="indefinite"/>
   </circle>
 
-  <text x="380" y="28" font-family="'Segoe UI', system-ui, sans-serif" font-size="18" fill="#94A3B8" opacity="0.6">&#x1F680;</text>
-  <text x="450" y="30" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="20" font-weight="700" fill="url(#ph-holo)" filter="url(#ph-glow)">
+  <text x="450" y="30" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="20" font-weight="700" fill="url(#ph-holo)" filter="url(#ph-glow)">
     Featured Projects
   </text>
   <line x1="280" y1="42" x2="620" y2="42" stroke="url(#ph-line)" stroke-width="0.8"/>
