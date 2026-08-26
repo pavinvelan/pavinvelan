@@ -267,9 +267,9 @@
 
 <br><br>
 
-<img src="https://github-readme-stats.vercel.app/api?username=pavinvelan&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&bg_color=0D1117&title_color=0EA5E9&icon_color=A855F7&text_color=CBD5E1" width="49%" alt="GitHub Stats"/>
+<img src="https://github-readme-stats-eight-theta.vercel.app/api?username=pavinvelan&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&bg_color=0D1117&title_color=0EA5E9&icon_color=A855F7&text_color=CBD5E1" width="49%" alt="GitHub Stats"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pavinvelan&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=0EA5E9&text_color=CBD5E1" width="39%" alt="Top Languages"/>
+<img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=pavinvelan&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=0EA5E9&text_color=CBD5E1" width="39%" alt="Top Languages"/>
 
 <br><br>
 
