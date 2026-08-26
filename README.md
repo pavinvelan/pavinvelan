@@ -6,7 +6,7 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/header.svg?v=5" alt="Pavinvelan S K — Software Developer | Full-Stack | AI & Data Analysis" width="100%"/>
+<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/header.svg?v=6" alt="Pavinvelan S K — Software Developer | Full-Stack | AI & Data Analysis" width="100%"/>
 
 <br>
 
@@ -32,19 +32,19 @@
 
 <!-- ================= ANIMATED DIVIDER ================= -->
 
-<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/divider.svg?v=5" width="100%"/>
+<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/divider.svg?v=6" width="100%"/>
 
 <!-- ================= ABOUT ME — TERMINAL STYLE ================= -->
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/about-terminal.svg?v=5" alt="About Me — Terminal" width="100%"/>
+<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/about-terminal.svg?v=6" alt="About Me — Terminal" width="100%"/>
 
 </div>
 
 <!-- ================= ANIMATED DIVIDER ================= -->
 
-<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/divider.svg?v=5" width="100%"/>
+<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/divider.svg?v=6" width="100%"/>
 
 <!-- ================= WHAT I DO ================= -->
 
@@ -56,34 +56,29 @@
 
 <table align="center">
 <tr>
-<td align="center" width="150">
+<td align="center" width="160">
 
 **🧩**<br>Full-Stack<br>Web Apps
 
 </td>
-<td align="center" width="150">
+<td align="center" width="160">
 
 **⚙️**<br>Backend<br>Services
 
 </td>
-<td align="center" width="150">
+<td align="center" width="160">
 
 **🏗️**<br>Clean<br>Architecture
 
 </td>
-<td align="center" width="150">
+<td align="center" width="160">
 
 **🗄️**<br>SQL &<br>NoSQL DBs
 
 </td>
-<td align="center" width="150">
+<td align="center" width="160">
 
-**📡**<br>IoT Device<br>Integration
-
-</td>
-<td align="center" width="150">
-
-**🤖**<br>AI & ML<br>Exploration
+**🤖**<br>AI & Data<br>Analysis
 
 </td>
 </tr>
@@ -91,13 +86,13 @@
 
 <!-- ================= ANIMATED DIVIDER ================= -->
 
-<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/divider.svg?v=5" width="100%"/>
+<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/divider.svg?v=6" width="100%"/>
 
 <!-- ================= TECH STACK & SKILLS ================= -->
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/skills.svg?v=5" alt="Tech Stack & Skills" width="100%"/>
+<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/skills.svg?v=6" alt="Tech Stack & Skills" width="100%"/>
 
 </div>
 
@@ -125,7 +120,7 @@
 
 <!-- ================= ANIMATED DIVIDER ================= -->
 
-<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/divider.svg?v=5" width="100%"/>
+<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/divider.svg?v=6" width="100%"/>
 
 <!-- ================= EXPERIENCE ================= -->
 
@@ -139,32 +134,29 @@
 
 <table align="center">
 <tr>
-<td>
+<td align="center" width="160">
 
-#### 🔹 Software Developer Trainee
-
-**NavaNala Technologies Pvt. Ltd.**  
-📍 Perundurai, Erode, Tamil Nadu &nbsp; | &nbsp; 📅 **Jul 2026 – Present**
-
-- ⚛️ Developing full-stack applications using **React.js, C# and ASP.NET Core**
-- 🏗️ Implementing backend services using **Clean Architecture and MVC**
-- 🔌 Building and integrating **REST APIs**
-- 🗄️ Using **Entity Framework Core** for database operations
+**🧩**<br>Full-Stack<br>Web Apps
 
 </td>
-</tr>
-<tr>
-<td>
+<td align="center" width="160">
 
-#### 🔹 Software Developer Intern
+**⚙️**<br>Backend<br>Services
 
-**Cube AI Solutions Tech Pvt. Ltd.**  
-📍 Erode, Tamil Nadu &nbsp; | &nbsp; 📅 **Jan 2026 – Apr 2026**
+</td>
+<td align="center" width="160">
 
-- ⚛️ Built real-time full-stack applications using **React.js and Express.js**
-- 🗄️ Developed **PostgreSQL** backends for real-time data monitoring
-- 📡 Integrated **IoT devices and sensors** with web applications
-- 🌐 Developed backend APIs and responsive interfaces for IoT systems
+**🏗️**<br>Clean<br>Architecture
+
+</td>
+<td align="center" width="160">
+
+**🗄️**<br>SQL &<br>NoSQL DBs
+
+</td>
+<td align="center" width="160">
+
+**🤖**<br>AI & Data<br>Analysis
 
 </td>
 </tr>
@@ -172,34 +164,34 @@
 
 <!-- ================= ANIMATED DIVIDER ================= -->
 
-<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/divider.svg?v=5" width="100%"/>
+<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/divider.svg?v=6" width="100%"/>
 
 <!-- ================= FEATURED PROJECTS ================= -->
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/projects-header.svg?v=5" alt="Featured Projects" width="100%"/>
+<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/projects-header.svg?v=6" alt="Featured Projects" width="100%"/>
 
 <br><br>
 
 <!-- Project 1 -->
-<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/project-card-1.svg?v=5" alt="Smart Poultry Farm Automation" width="100%"/>
+<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/project-card-1.svg?v=6" alt="Smart Poultry Farm Automation" width="100%"/>
 
 <br><br>
 
 <!-- Project 2 -->
-<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/project-card-2.svg?v=5" alt="Ambulance Siren Detection & Smart Traffic Control" width="100%"/>
+<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/project-card-2.svg?v=6" alt="Ambulance Siren Detection & Smart Traffic Control" width="100%"/>
 
 <br><br>
 
 <!-- Project 3 -->
-<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/project-card-3.svg?v=5" alt="Vehicle Underbody & Blindspot Monitoring" width="100%"/>
+<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/project-card-3.svg?v=6" alt="Vehicle Underbody & Blindspot Monitoring" width="100%"/>
 
 </div>
 
 <!-- ================= ANIMATED DIVIDER ================= -->
 
-<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/divider.svg?v=5" width="100%"/>
+<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/divider.svg?v=6" width="100%"/>
 
 <!-- ================= EDUCATION ================= -->
 
@@ -213,20 +205,29 @@
 
 <table align="center">
 <tr>
-<td align="center" width="420">
+<td align="center" width="160">
 
-**🏛️ B.Sc. Information Systems**<br>
-Kongu Engineering College<br>
-📍 Erode, Tamil Nadu<br>
-📅 Jul 2023 – Apr 2026
+**🧩**<br>Full-Stack<br>Web Apps
 
 </td>
-<td align="center" width="420">
+<td align="center" width="160">
 
-**🏫 Higher Secondary — CS & Math**<br>
-Kongu Matric Hr. Sec. School<br>
-📍 Erode, Tamil Nadu<br>
-📅 2022 – 2023
+**⚙️**<br>Backend<br>Services
+
+</td>
+<td align="center" width="160">
+
+**🏗️**<br>Clean<br>Architecture
+
+</td>
+<td align="center" width="160">
+
+**🗄️**<br>SQL &<br>NoSQL DBs
+
+</td>
+<td align="center" width="160">
+
+**🤖**<br>AI & Data<br>Analysis
 
 </td>
 </tr>
@@ -234,7 +235,7 @@ Kongu Matric Hr. Sec. School<br>
 
 <!-- ================= ANIMATED DIVIDER ================= -->
 
-<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/divider.svg?v=5" width="100%"/>
+<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/divider.svg?v=6" width="100%"/>
 
 <!-- ================= COURSES ================= -->
 
@@ -256,13 +257,13 @@ Kongu Matric Hr. Sec. School<br>
 
 <!-- ================= ANIMATED DIVIDER ================= -->
 
-<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/divider.svg?v=5" width="100%"/>
+<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/divider.svg?v=6" width="100%"/>
 
 <!-- ================= GITHUB STATS ================= -->
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/stats-header.svg?v=5" alt="GitHub Insights" width="100%"/>
+<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/stats-header.svg?v=6" alt="GitHub Insights" width="100%"/>
 
 <br><br>
 
@@ -278,7 +279,7 @@ Kongu Matric Hr. Sec. School<br>
 
 <!-- ================= ANIMATED DIVIDER ================= -->
 
-<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/divider.svg?v=5" width="100%"/>
+<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/divider.svg?v=6" width="100%"/>
 
 <!-- ================= CONTRIBUTION ACTIVITY ================= -->
 
@@ -294,7 +295,7 @@ Kongu Matric Hr. Sec. School<br>
 
 <!-- ================= ANIMATED DIVIDER ================= -->
 
-<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/divider.svg?v=5" width="100%"/>
+<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/divider.svg?v=6" width="100%"/>
 
 <!-- ================= CONNECT ================= -->
 
@@ -318,7 +319,7 @@ Kongu Matric Hr. Sec. School<br>
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/footer.svg?v=5" alt="Build. Learn. Ship. Repeat." width="100%"/>
+<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/footer.svg?v=6" alt="Build. Learn. Ship. Repeat." width="100%"/>
 
 </div>
 

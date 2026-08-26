@@ -98,7 +98,7 @@
     <animate attributeName="opacity" values="0;1" dur="0.3s" begin="2.8s" fill="freeze"/>
   </text>
   <text x="65" y="234" font-family="'Cascadia Code', 'Fira Code', 'Consolas', monospace" font-size="12.5" opacity="0">
-    <tspan fill="#0EA5E9">"iot"</tspan><tspan fill="#64748B">: </tspan><tspan fill="#22C55E">"Raspberry Pi, Sensors, Real-Time Systems"</tspan>
+    <tspan fill="#0EA5E9">"ai_data"</tspan><tspan fill="#64748B">: </tspan><tspan fill="#22C55E">"Machine Learning, Data Analysis, LLMs"</tspan>
     <animate attributeName="opacity" values="0;1" dur="0.3s" begin="3.1s" fill="freeze"/>
   </text>
   <text x="65" y="252" font-family="'Cascadia Code', 'Fira Code', 'Consolas', monospace" font-size="12.5" opacity="0">
