@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 55" width="100%">
+  <defs>
+    <linearGradient id="sh-holo" gradientUnits="userSpaceOnUse" x1="200" y1="0" x2="650" y2="0">
+      <stop offset="0%" stop-color="#22C55E">
+        <animate attributeName="stop-color" values="#22C55E;#0EA5E9;#A855F7;#22C55E" dur="5s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#0EA5E9">
+        <animate attributeName="stop-color" values="#0EA5E9;#A855F7;#22C55E;#0EA5E9" dur="5s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#A855F7">
+        <animate attributeName="stop-color" values="#A855F7;#22C55E;#0EA5E9;#A855F7" dur="5s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <linearGradient id="sh-line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="transparent"/>
+      <stop offset="20%" stop-color="#22C55E" stop-opacity="0.3"/>
+      <stop offset="50%" stop-color="#0EA5E9" stop-opacity="0.2"/>
+      <stop offset="80%" stop-color="#A855F7" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="transparent"/>
+    </linearGradient>
+    <filter id="sh-glow" x="-10%" y="-30%" width="120%" height="160%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="sh-p-glow" x="-200%" y="-200%" width="500%" height="500%">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect x="35" y="16" width="8" height="8" rx="1" fill="#22C55E" opacity="0.3" filter="url(#sh-p-glow)">
+    <animate attributeName="opacity" values="0.15;0.5;0.15" dur="4s" repeatCount="indefinite"/>
+    <animateTransform attributeName="transform" type="rotate" values="0 39 20;360 39 20" dur="10s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="808" y="16" width="8" height="8" rx="1" fill="#A855F7" opacity="0.3" filter="url(#sh-p-glow)">
+    <animate attributeName="opacity" values="0.15;0.5;0.15" dur="5s" repeatCount="indefinite"/>
+    <animateTransform attributeName="transform" type="rotate" values="0 812 20;-360 812 20" dur="12s" repeatCount="indefinite"/>
+  </rect>
+
+  <circle cx="140" cy="35" r="1" fill="#0EA5E9" opacity="0.3" filter="url(#sh-p-glow)">
+    <animate attributeName="cy" values="35;28;35" dur="5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="710" cy="12" r="1" fill="#22C55E" opacity="0.25" filter="url(#sh-p-glow)">
+    <animate attributeName="cy" values="12;7;12" dur="4s" repeatCount="indefinite"/>
+  </circle>
+
+  <text x="375" y="28" font-family="'Segoe UI', system-ui, sans-serif" font-size="18" fill="#94A3B8" opacity="0.6">&#x1F4CA;</text>
+  <text x="450" y="30" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="20" font-weight="700" fill="url(#sh-holo)" filter="url(#sh-glow)">
+    GitHub Insights
+  </text>
+  <line x1="300" y1="42" x2="600" y2="42" stroke="url(#sh-line)" stroke-width="0.8"/>
+  <circle r="1.5" fill="#22C55E" opacity="0.7" filter="url(#sh-p-glow)">
+    <animate attributeName="cx" values="300;600;300" dur="6s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="42;42;42" dur="6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.3;0.9;0.3" dur="6s" repeatCount="indefinite"/>
+  </circle>
+</svg>\n

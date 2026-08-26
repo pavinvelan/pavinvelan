@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 20" width="100%">
+  <defs>
+    <linearGradient id="line-grad" gradientUnits="userSpaceOnUse" x1="0" y1="10" x2="900" y2="10">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="15%" stop-color="#0EA5E9">
+        <animate attributeName="offset" values="0.05;0.25;0.05" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="40%" stop-color="#A855F7">
+        <animate attributeName="offset" values="0.30;0.50;0.30" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="60%" stop-color="#F472B6">
+        <animate attributeName="offset" values="0.50;0.70;0.50" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="85%" stop-color="#22C55E">
+        <animate attributeName="offset" values="0.75;0.95;0.75" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+
+    <filter id="line-glow" x="-5%" y="-100%" width="110%" height="300%">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="node-glow" x="-200%" y="-200%" width="500%" height="500%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <line x1="80" y1="10" x2="820" y2="10" stroke="url(#line-grad)" stroke-width="1.2" stroke-linecap="round" filter="url(#line-glow)"/>
+  <line x1="120" y1="10" x2="780" y2="10" stroke="url(#line-grad)" stroke-width="0.3" stroke-linecap="round" opacity="0.4"/>
+
+  <circle cx="200" cy="10" r="2" fill="#0EA5E9" opacity="0.6" filter="url(#node-glow)">
+    <animate attributeName="opacity" values="0.3;0.9;0.3" dur="3s" repeatCount="indefinite"/>
+    <animate attributeName="r" values="1.5;2.5;1.5" dur="3s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="350" cy="10" r="1.5" fill="#A855F7" opacity="0.5" filter="url(#node-glow)">
+    <animate attributeName="opacity" values="0.3;0.8;0.3" dur="4s" repeatCount="indefinite" begin="0.5s"/>
+    <animate attributeName="r" values="1;2;1" dur="4s" repeatCount="indefinite" begin="0.5s"/>
+  </circle>
+  <circle cx="450" cy="10" r="3" fill="#F472B6" opacity="0.7" filter="url(#node-glow)">
+    <animate attributeName="opacity" values="0.4;1;0.4" dur="2.5s" repeatCount="indefinite" begin="1s"/>
+    <animate attributeName="r" values="2;3.5;2" dur="2.5s" repeatCount="indefinite" begin="1s"/>
+  </circle>
+  <circle cx="550" cy="10" r="1.5" fill="#22C55E" opacity="0.5" filter="url(#node-glow)">
+    <animate attributeName="opacity" values="0.3;0.8;0.3" dur="3.5s" repeatCount="indefinite" begin="1.5s"/>
+    <animate attributeName="r" values="1;2;1" dur="3.5s" repeatCount="indefinite" begin="1.5s"/>
+  </circle>
+  <circle cx="700" cy="10" r="2" fill="#0EA5E9" opacity="0.6" filter="url(#node-glow)">
+    <animate attributeName="opacity" values="0.3;0.9;0.3" dur="3s" repeatCount="indefinite" begin="2s"/>
+    <animate attributeName="r" values="1.5;2.5;1.5" dur="3s" repeatCount="indefinite" begin="2s"/>
+  </circle>
+
+  <circle r="2" fill="#38BDF8" opacity="0.8" filter="url(#node-glow)">
+    <animate attributeName="cx" values="80;820;80" dur="8s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="10;10;10" dur="8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.3;1;0.3" dur="8s" repeatCount="indefinite"/>
+  </circle>
+  <circle r="1.5" fill="#F472B6" opacity="0.6" filter="url(#node-glow)">
+    <animate attributeName="cx" values="820;80;820" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="10;10;10" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.2;0.8;0.2" dur="10s" repeatCount="indefinite"/>
+  </circle>
+</svg>\n

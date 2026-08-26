@@ -1,173 +1,327 @@
-<!-- ================= HEADER ================= -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!-- ░░░░░░░░░░░░░░░░░░ PAVINVELAN S K — GITHUB PROFILE ░░░░░░░░░░░░░░░░░░ -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
 
-<h1 align="center">👨‍💻 Pavinvelan S K</h1>
-
-<h3 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2200&pause=700&color=00C2FF&center=true&vCenter=true&width=600&lines=Information+Systems+Student;Aspiring+Developer;Industrial+IoT+4.0+Learner;Problem+Solver+%7C+Tech+Explorer" />
-</h3>
-
-<p align="center">
-  <img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="260"/>
-</p>
-
-<div align="center">
-  
-[![Email](https://img.shields.io/badge/📧_Email-FF4B4B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pavinvelansk@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/🔗_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pavinvelan)
-[![Phone](https://img.shields.io/badge/📞_Contact-25A18E?style=for-the-badge&logo=phone&logoColor=white)](tel:+917904081525)
-
-</div>
-
----
-
-<!-- ================= ABOUT ================= -->
-
-## 🧑‍🚀 About Me  
-
-I’m **Pavinvelan**, an Information Systems student passionate about **technology, system design, IIoT 4.0, and modern web development**.  
-I love converting ideas into functional digital solutions using creativity, logic, and real-world problem-solving.
-
-### 🌟 What Defines Me
-- 🚀 Passionate lifelong learner  
-- 🔧 Experience with IoT, Android development & automation  
-- 🤝 Strong communicator & team collaborator  
-- 🧠 Logical thinker who enjoys solving challenges  
-
----
-
-<!-- ================= TECH STACK ================= -->
-
-## 🛠️ Tech Stack  
+<!-- ================= ANIMATED HERO BANNER ================= -->
 
 <div align="center">
 
-### 💻 Languages  
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00427E?style=for-the-badge&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+<img src="./assets/header.svg" alt="Pavinvelan S K — Software Developer | Full-Stack | IoT | AI" width="100%"/>
 
-### 🎨 Frontend  
-![HTML5](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+<br>
 
-### ⚙️ Backend & Databases  
-![MySQL](https://img.shields.io/badge/MySQL-00618A?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+<!-- Typing animation -->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2500&pause=900&color=0EA5E9&center=true&vCenter=true&width=800&height=55&lines=Building+real-time+full-stack+applications;ASP.NET+Core+%7C+React.js+%7C+Node.js;IoT+%7C+Sensors+%7C+Real-Time+Systems;Clean+Architecture+%7C+REST+APIs+%7C+EF+Core;Exploring+Machine+Learning+%26+LLMs" alt="Typing SVG"/>
 
-### 🏭 IIoT / IoT  
-![IIoT](https://img.shields.io/badge/Industrial_IoT_4.0-0A66C2?style=for-the-badge&logo=internet-of-things&logoColor=white)
+<br>
 
-### 🧰 Tools  
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white)
+<!-- Social badges -->
+<a href="mailto:pavinvelansk@gmail.com"><img src="https://img.shields.io/badge/Email-0EA5E9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://www.linkedin.com/in/pavinvelan-sk-09872a3a7"><img src="https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://github.com/pavinvelan"><img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="tel:+917904081525"><img src="https://img.shields.io/badge/Contact-16A085?style=for-the-badge&logo=phone&logoColor=white" alt="Phone"/></a>
+
+<br>
+
+<!-- Profile views & followers -->
+<img src="https://komarev.com/ghpvc/?username=pavinvelan&style=for-the-badge&color=0EA5E9&label=PROFILE+VIEWS" alt="Profile views"/>
+&nbsp;
+<img src="https://img.shields.io/github/followers/pavinvelan?style=for-the-badge&color=A855F7&label=FOLLOWERS&logo=github" alt="Followers"/>
 
 </div>
 
----
+<!-- ================= ANIMATED DIVIDER ================= -->
 
-<!-- ================= COURSEWORK ================= -->
+<img src="./assets/divider.svg" width="100%"/>
 
-## 📘 Coursework & Learning Focus  
+<!-- ================= ABOUT ME — TERMINAL STYLE ================= -->
 
-- Programming Languages  
-- Web Development  
-- Database Management (MySQL, MongoDB)  
-- Operating Systems  
-- **Industrial Internet of Things (IIoT) 4.0**  
-- Sensor Integration & Automation  
+<div align="center">
 
----
+<img src="./assets/about-terminal.svg" alt="About Me — Terminal" width="100%"/>
 
-<!-- ================= PROJECTS ================= -->
+</div>
 
-## 🚀 Featured Projects  
+<!-- ================= ANIMATED DIVIDER ================= -->
 
-### 🔹 **Vehicle Underbody & Blindspot Monitoring System**
-- Real-time detection using cameras and sensors  
-- Edge-display visualization for driver safety  
-- Funded by **TBI – Kongu Engineering College**
+<img src="./assets/divider.svg" width="100%"/>
 
-### 🔹 **Android Object Detection App (Internship Project)**
-- Developed using **Android Studio**  
-- On-device object detection for vehicle safety  
-- Industry-level practical implementation
+<!-- ================= WHAT I DO ================= -->
 
-### 🔹 **Smart Voting System – Presentation Winner**
-- Presented at **KPR Engineering College**  
-- Won **Second Prize**  
-- Focused on secure, structured voting workflow  
+<div align="center">
 
-### 🔹 **IoT Automation System**
-- Sensor & microcontroller integration  
-- Real-time automation pipeline  
-- Demonstrated IoT communication flows  
+### ⚡ What I Do
 
----
+</div>
 
-<!-- ================= INTERNSHIP ================= -->
+<table align="center">
+<tr>
+<td align="center" width="150">
 
-## 🧑‍🏫 Internship  
+**🧩**<br>Full-Stack<br>Web Apps
 
-**Android App Development Intern — Kartech Technologies (May–June 2025)**  
-- Built components for real-time monitoring Android app  
-- Integrated object detection modules  
-- Collaborated with team for testing & deployment  
+</td>
+<td align="center" width="150">
 
----
+**⚙️**<br>Backend<br>Services
+
+</td>
+<td align="center" width="150">
+
+**🏗️**<br>Clean<br>Architecture
+
+</td>
+<td align="center" width="150">
+
+**🗄️**<br>SQL &<br>NoSQL DBs
+
+</td>
+<td align="center" width="150">
+
+**📡**<br>IoT Device<br>Integration
+
+</td>
+<td align="center" width="150">
+
+**🤖**<br>AI & ML<br>Exploration
+
+</td>
+</tr>
+</table>
+
+<!-- ================= ANIMATED DIVIDER ================= -->
+
+<img src="./assets/divider.svg" width="100%"/>
+
+<!-- ================= TECH STACK & SKILLS ================= -->
+
+<div align="center">
+
+<img src="./assets/skills.svg" alt="Tech Stack & Skills" width="100%"/>
+
+</div>
+
+<br>
+
+<!-- Badge supplements -->
+<div align="center">
+
+![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-00618A?style=flat-square&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black)
+
+</div>
+
+<!-- ================= ANIMATED DIVIDER ================= -->
+
+<img src="./assets/divider.svg" width="100%"/>
+
+<!-- ================= EXPERIENCE ================= -->
+
+<div align="center">
+
+### 💼 Experience
+
+</div>
+
+<br>
+
+<table align="center">
+<tr>
+<td>
+
+#### 🔹 Software Developer Trainee
+
+**NavaNala Technologies Pvt. Ltd.**
+📍 Perundurai, Erode, Tamil Nadu &nbsp; | &nbsp; 📅 **Jul 2026 – Present**
+
+- ⚛️ Developing full-stack applications using **React.js, C# and ASP.NET Core**
+- 🏗️ Implementing backend services using **Clean Architecture and MVC**
+- 🔌 Building and integrating **REST APIs**
+- 🗄️ Using **Entity Framework Core** for database operations
+
+</td>
+</tr>
+<tr>
+<td>
+
+#### 🔹 Software Developer Intern
+
+**Cube AI Solutions Tech Pvt. Ltd.**
+📍 Erode, Tamil Nadu &nbsp; | &nbsp; 📅 **Jan 2026 – Apr 2026**
+
+- ⚛️ Built real-time full-stack applications using **React.js and Express.js**
+- 🗄️ Developed **PostgreSQL** backends for real-time data monitoring
+- 📡 Integrated **IoT devices and sensors** with web applications
+- 🌐 Developed backend APIs and responsive interfaces for IoT systems
+
+</td>
+</tr>
+</table>
+
+<!-- ================= ANIMATED DIVIDER ================= -->
+
+<img src="./assets/divider.svg" width="100%"/>
+
+<!-- ================= FEATURED PROJECTS ================= -->
+
+<div align="center">
+
+<img src="./assets/projects-header.svg" alt="Featured Projects" width="100%"/>
+
+<br><br>
+
+<!-- Project 1 -->
+<img src="./assets/project-card-1.svg" alt="Smart Poultry Farm Automation" width="100%"/>
+
+<br><br>
+
+<!-- Project 2 -->
+<img src="./assets/project-card-2.svg" alt="Ambulance Siren Detection & Smart Traffic Control" width="100%"/>
+
+<br><br>
+
+<!-- Project 3 -->
+<img src="./assets/project-card-3.svg" alt="Vehicle Underbody & Blindspot Monitoring" width="100%"/>
+
+</div>
+
+<!-- ================= ANIMATED DIVIDER ================= -->
+
+<img src="./assets/divider.svg" width="100%"/>
 
 <!-- ================= EDUCATION ================= -->
 
-## 🎓 Education  
-
-**B.Sc (Computer Technology – Information Systems)**  
-📍 Kongu Engineering College, Erode (2023–Present)  
-**Focus:** Web Development, DBMS, Machine Learning, Deep Learning, UI&UX, **IoT**
-
-**Grade 12 – Computer Science**  
-📍 Kongu Vellalar Matric Higher Secondary School (2021–2023)  
-
-
----
-
-<!-- ================= CERTIFICATIONS ================= -->
-
-## 🏅 Certifications  
-
-- **Prompt Engineering** — Effective prompt creation & real-world AI model usage  
-- **Industrial Internet of Things (IIoT) 4.0 Basics** — Understanding sensors, connectivity & IIoT architecture  
-
----
-
-<!-- ================= STATS ================= -->
-
-## 📊 GitHub Insights  
-
 <div align="center">
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=pavinvelan&theme=highcontrast&hide_border=true)  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=pavinvelan&layout=compact&theme=highcontrast&hide_border=true)
+### 🎓 Education
 
 </div>
 
----
+<br>
 
-<!-- ================= CONTACT ================= -->
+<table align="center">
+<tr>
+<td align="center" width="420">
 
-## 📞 Contact  
+**🏛️ B.Sc. Information Systems**<br>
+Kongu Engineering College<br>
+📍 Erode, Tamil Nadu<br>
+📅 Jul 2023 – Apr 2026
 
-📧 **Email:** pavinvelansk@gmail.com  
-📱 **Phone:** +91 7904081525  
-🔗 **LinkedIn:** https://www.linkedin.com/in/pavinvelan  
+</td>
+<td align="center" width="420">
 
----
+**🏫 Higher Secondary — CS & Math**<br>
+Kongu Matric Hr. Sec. School<br>
+📍 Erode, Tamil Nadu<br>
+📅 2022 – 2023
 
-<!-- ================= QUOTE ================= -->
+</td>
+</tr>
+</table>
 
-## ✨ Quote of the Day  
+<!-- ================= ANIMATED DIVIDER ================= -->
 
-> **“Code with purpose. Learn with passion. Grow with intention.”** ✨
+<img src="./assets/divider.svg" width="100%"/>
 
----
+<!-- ================= COURSES ================= -->
+
+<div align="center">
+
+### 📚 Courses & Certifications
+
+</div>
+
+<br>
+
+<div align="center">
+
+| 📘 | **Introduction to Industry 4.0 and IIoT** | NPTEL — 3 Credits |
+|:--:|:--|:--|
+| 🤖 | **Prompt Engineering** | Kongu Engineering College — 1 Credit |
+
+</div>
+
+<!-- ================= ANIMATED DIVIDER ================= -->
+
+<img src="./assets/divider.svg" width="100%"/>
+
+<!-- ================= GITHUB STATS ================= -->
+
+<div align="center">
+
+<img src="./assets/stats-header.svg" alt="GitHub Insights" width="100%"/>
+
+<br><br>
+
+<img src="https://github-readme-stats.vercel.app/api?username=pavinvelan&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&bg_color=0D1117&title_color=0EA5E9&icon_color=A855F7&text_color=CBD5E1" width="49%" alt="GitHub Stats"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pavinvelan&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=0EA5E9&text_color=CBD5E1" width="39%" alt="Top Languages"/>
+
+<br><br>
+
+<img src="https://github-readme-streak-stats.herokuapp.com?user=pavinvelan&theme=tokyonight&hide_border=true&background=0D1117&ring=0EA5E9&fire=F472B6&currStreakLabel=A855F7&sideLabels=94A3B8&dates=475569" width="55%" alt="GitHub Streak"/>
+
+</div>
+
+<!-- ================= ANIMATED DIVIDER ================= -->
+
+<img src="./assets/divider.svg" width="100%"/>
+
+<!-- ================= CONTRIBUTION ACTIVITY ================= -->
+
+<div align="center">
+
+### 🐍 Contribution Activity
+
+<br>
+
+<img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake" width="100%"/>
+
+</div>
+
+<!-- ================= ANIMATED DIVIDER ================= -->
+
+<img src="./assets/divider.svg" width="100%"/>
+
+<!-- ================= CONNECT ================= -->
+
+<div align="center">
+
+### 🤝 Let's Connect
+
+<br>
+
+<a href="mailto:pavinvelansk@gmail.com"><img src="https://img.shields.io/badge/Email-0EA5E9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/pavinvelan-sk-09872a3a7"><img src="https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+&nbsp;&nbsp;
+<a href="https://github.com/pavinvelan"><img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+
+</div>
+
+<!-- ================= ANIMATED FOOTER ================= -->
+
+<br>
+
+<div align="center">
+
+<img src="./assets/footer.svg" alt="Build. Learn. Ship. Repeat." width="100%"/>
+
+</div>
+
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!-- ░░░░░░░░░░░░░░░░░░░░░ END OF README ░░░░░░░░░░░░░░░░░░░░░░░░ -->
+<!-- ═══════════════════════════════════════════════════════════════ -->\n

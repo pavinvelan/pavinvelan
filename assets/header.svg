@@ -1,0 +1,229 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" width="100%">
+  <defs>
+    <!-- Background gradient -->
+    <linearGradient id="bg" x1="0" y1="0" x2="900" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#020617"/>
+      <stop offset="35%" stop-color="#0F172A"/>
+      <stop offset="65%" stop-color="#1E1B4B"/>
+      <stop offset="100%" stop-color="#020617"/>
+    </linearGradient>
+
+    <!-- Holographic text gradient with color cycling -->
+    <linearGradient id="holo-text" gradientUnits="userSpaceOnUse" x1="200" y1="0" x2="700" y2="0">
+      <stop offset="0%" stop-color="#0EA5E9">
+        <animate attributeName="stop-color" values="#0EA5E9;#A855F7;#F472B6;#22C55E;#0EA5E9" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="33%" stop-color="#A855F7">
+        <animate attributeName="stop-color" values="#A855F7;#F472B6;#22C55E;#0EA5E9;#A855F7" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="66%" stop-color="#F472B6">
+        <animate attributeName="stop-color" values="#F472B6;#22C55E;#0EA5E9;#A855F7;#F472B6" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#22C55E">
+        <animate attributeName="stop-color" values="#22C55E;#0EA5E9;#A855F7;#F472B6;#22C55E" dur="6s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+
+    <!-- Card border gradient -->
+    <linearGradient id="card-border" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.5">
+        <animate attributeName="stop-opacity" values="0.3;0.7;0.3" dur="3s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#A855F7" stop-opacity="0.3">
+        <animate attributeName="stop-opacity" values="0.2;0.6;0.2" dur="3s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#F472B6" stop-opacity="0.5">
+        <animate attributeName="stop-opacity" values="0.3;0.7;0.3" dur="3s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+
+    <!-- Grid pattern -->
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="0.4"/>
+    </pattern>
+
+    <!-- Glow filters -->
+    <filter id="text-glow" x="-15%" y="-30%" width="130%" height="160%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="particle-glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="card-glow" x="-3%" y="-5%" width="106%" height="110%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="orb-blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="20"/>
+    </filter>
+  </defs>
+
+  <style>
+    @keyframes orbit1 { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes orbit2 { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+    @keyframes orbit3 { from { transform: rotate(90deg); } to { transform: rotate(450deg); } }
+    @keyframes pulse { 0%, 100% { opacity: 0.04; } 50% { opacity: 0.12; } }
+    @keyframes gridFade { 0%, 100% { opacity: 0.08; } 50% { opacity: 0.18; } }
+    @keyframes cornerBlink { 0%, 100% { opacity: 0.3; } 50% { opacity: 0.9; } }
+    .orb1 { animation: orbit1 28s linear infinite; transform-origin: 450px 160px; }
+    .orb2 { animation: orbit2 35s linear infinite; transform-origin: 450px 160px; }
+    .orb3 { animation: orbit3 40s linear infinite; transform-origin: 450px 160px; }
+    .bg-pulse { animation: pulse 8s ease-in-out infinite; }
+    .grid-anim { animation: gridFade 10s ease-in-out infinite; }
+    .corner-dot { animation: cornerBlink 2s ease-in-out infinite; }
+  </style>
+
+  <!-- Background -->
+  <rect width="900" height="320" fill="url(#bg)"/>
+  <rect width="900" height="320" fill="url(#grid)" class="grid-anim"/>
+
+  <!-- Bokeh orbs -->
+  <circle cx="100" cy="50" r="140" fill="#0EA5E9" filter="url(#orb-blur)" class="bg-pulse"/>
+  <circle cx="800" cy="270" r="120" fill="#A855F7" filter="url(#orb-blur)" class="bg-pulse" style="animation-delay:-3s"/>
+  <circle cx="450" cy="160" r="170" fill="#F472B6" filter="url(#orb-blur)" class="bg-pulse" style="animation-delay:-5s"/>
+  <circle cx="280" cy="300" r="90" fill="#22C55E" filter="url(#orb-blur)" class="bg-pulse" style="animation-delay:-1.5s"/>
+  <circle cx="680" cy="30" r="100" fill="#818CF8" filter="url(#orb-blur)" class="bg-pulse" style="animation-delay:-6s"/>
+
+  <!-- Floating particles -->
+  <circle cx="70" cy="50" r="2" fill="#0EA5E9" opacity="0.3" filter="url(#particle-glow)">
+    <animate attributeName="cy" values="50;35;50" dur="5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.2;0.8;0.2" dur="5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="540" cy="25" r="1.5" fill="#0EA5E9" opacity="0.2" filter="url(#particle-glow)">
+    <animate attributeName="cy" values="25;8;25" dur="7s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.15;0.6;0.15" dur="7s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="250" cy="180" r="2" fill="#0EA5E9" opacity="0.25" filter="url(#particle-glow)">
+    <animate attributeName="cy" values="180;165;180" dur="5.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.2;0.7;0.2" dur="5.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="820" cy="130" r="1" fill="#0EA5E9" opacity="0.3" filter="url(#particle-glow)">
+    <animate attributeName="cy" values="130;122;130" dur="4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.25;0.75;0.25" dur="4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="150" cy="280" r="1.5" fill="#A855F7" opacity="0.2" filter="url(#particle-glow)">
+    <animate attributeName="cy" values="280;260;280" dur="7s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.15;0.65;0.15" dur="7s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="450" cy="100" r="1.5" fill="#A855F7" opacity="0.25" filter="url(#particle-glow)">
+    <animate attributeName="cy" values="100;85;100" dur="6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.2;0.7;0.2" dur="6s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="180" cy="120" r="1" fill="#A855F7" opacity="0.2" filter="url(#particle-glow)">
+    <animate attributeName="cy" values="120;102;120" dur="4.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.15;0.6;0.15" dur="4.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="620" cy="285" r="2" fill="#A855F7" opacity="0.3" filter="url(#particle-glow)">
+    <animate attributeName="cy" values="285;273;285" dur="4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.2;0.75;0.2" dur="4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="220" cy="40" r="3" fill="#F472B6" opacity="0.2" filter="url(#particle-glow)">
+    <animate attributeName="cy" values="40;20;40" dur="4.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.15;0.65;0.15" dur="4.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="710" cy="45" r="3" fill="#F472B6" opacity="0.2" filter="url(#particle-glow)">
+    <animate attributeName="cy" values="45;28;45" dur="6.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.2;0.7;0.2" dur="6.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="650" cy="200" r="2.5" fill="#F472B6" opacity="0.25" filter="url(#particle-glow)">
+    <animate attributeName="cy" values="200;180;200" dur="4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.2;0.8;0.2" dur="4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="310" cy="270" r="2" fill="#22C55E" opacity="0.2" filter="url(#particle-glow)">
+    <animate attributeName="cy" values="270;255;270" dur="6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.15;0.6;0.15" dur="6s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="790" cy="260" r="1.5" fill="#22C55E" opacity="0.25" filter="url(#particle-glow)">
+    <animate attributeName="cy" values="260;240;260" dur="5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.2;0.7;0.2" dur="5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="480" cy="290" r="2.5" fill="#818CF8" opacity="0.2" filter="url(#particle-glow)">
+    <animate attributeName="cy" values="290;272;290" dur="5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.15;0.65;0.15" dur="5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="380" cy="30" r="1" fill="#38BDF8" opacity="0.3" filter="url(#particle-glow)">
+    <animate attributeName="cy" values="30;20;30" dur="8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.2;0.65;0.2" dur="8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="850" cy="50" r="2" fill="#38BDF8" opacity="0.2" filter="url(#particle-glow)">
+    <animate attributeName="cy" values="50;35;50" dur="7s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.15;0.7;0.15" dur="7s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Orbital rings -->
+  <g class="orb1">
+    <ellipse cx="450" cy="160" rx="340" ry="75" fill="none" stroke="#0EA5E9" stroke-width="0.6" opacity="0.15" stroke-dasharray="6 8"/>
+    <circle cx="790" cy="160" r="3.5" fill="#0EA5E9" opacity="0.9" filter="url(#particle-glow)"/>
+    <circle cx="110" cy="160" r="2" fill="#0EA5E9" opacity="0.5" filter="url(#particle-glow)"/>
+  </g>
+
+  <g class="orb2">
+    <ellipse cx="450" cy="160" rx="280" ry="110" fill="none" stroke="#A855F7" stroke-width="0.5" opacity="0.12" stroke-dasharray="4 10"/>
+    <circle cx="730" cy="160" r="3" fill="#A855F7" opacity="0.8" filter="url(#particle-glow)"/>
+    <circle cx="170" cy="160" r="1.5" fill="#A855F7" opacity="0.4" filter="url(#particle-glow)"/>
+  </g>
+
+  <g class="orb3">
+    <ellipse cx="450" cy="160" rx="220" ry="55" fill="none" stroke="#F472B6" stroke-width="0.4" opacity="0.1" stroke-dasharray="3 12"/>
+    <circle cx="670" cy="160" r="2.5" fill="#F472B6" opacity="0.7" filter="url(#particle-glow)"/>
+  </g>
+
+  <!-- Glassmorphism Card -->
+  <rect x="175" y="65" width="550" height="190" rx="18" fill="none" stroke="url(#card-border)" stroke-width="2" filter="url(#card-glow)"/>
+  <rect x="175" y="65" width="550" height="190" rx="18" fill="#0F172A" fill-opacity="0.55"/>
+  <rect x="175" y="65" width="550" height="190" rx="18" fill="none" stroke="url(#card-border)" stroke-width="1.2"/>
+  <rect x="180" y="70" width="540" height="180" rx="15" fill="none" stroke="#334155" stroke-width="0.3" opacity="0.4"/>
+
+  <!-- Corner accent dots -->
+  <circle cx="190" cy="80" r="2" fill="#0EA5E9" class="corner-dot"/>
+  <circle cx="710" cy="80" r="2" fill="#A855F7" class="corner-dot" style="animation-delay:0.5s"/>
+  <circle cx="190" cy="240" r="2" fill="#22C55E" class="corner-dot" style="animation-delay:1s"/>
+  <circle cx="710" cy="240" r="2" fill="#F472B6" class="corner-dot" style="animation-delay:1.5s"/>
+
+  <!-- Text content -->
+  <text x="450" y="108" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11" fill="#64748B" letter-spacing="4" font-weight="400">
+    WELCOME TO MY PROFILE
+    <animate attributeName="opacity" values="0;0;1" dur="0.8s" fill="freeze"/>
+  </text>
+
+  <text x="450" y="155" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="48" font-weight="700" fill="url(#holo-text)" filter="url(#text-glow)">
+    Pavinvelan S K
+    <animate attributeName="opacity" values="0;1" dur="1s" begin="0.3s" fill="freeze"/>
+  </text>
+
+  <text x="450" y="190" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="15" fill="#94A3B8" letter-spacing="2.5" font-weight="300">
+    Software Developer  ·  Full-Stack  ·  IoT  ·  AI
+    <animate attributeName="opacity" values="0;0;1" dur="1.5s" fill="freeze"/>
+  </text>
+
+  <line x1="340" y1="205" x2="560" y2="205" stroke="url(#card-border)" stroke-width="0.8" opacity="0">
+    <animate attributeName="opacity" values="0;0;0.5" dur="2s" fill="freeze"/>
+  </line>
+
+  <text x="450" y="230" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11" fill="#475569" letter-spacing="1.5">
+    Building real-time applications with modern tech
+    <animate attributeName="opacity" values="0;0;0;0.8" dur="2.5s" fill="freeze"/>
+  </text>
+
+  <!-- Bottom wave -->
+  <path d="M0 295 Q150 275 300 290 T600 285 T900 295 L900 320 L0 320 Z" fill="#020617" opacity="0.5"/>
+  <path d="M0 305 Q200 285 400 300 T800 292 T900 305 L900 320 L0 320 Z" fill="#020617" opacity="0.7"/>
+
+  <line x1="0" y1="319" x2="900" y2="319" stroke="#0EA5E9" stroke-width="1" opacity="0.15">
+    <animate attributeName="opacity" values="0.1;0.3;0.1" dur="4s" repeatCount="indefinite"/>
+  </line>
+</svg>\n

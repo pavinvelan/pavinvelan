@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 420" width="100%">
+  <defs>
+    <linearGradient id="term-bg" x1="0" y1="0" x2="850" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#020617"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+
+    <linearGradient id="titlebar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+
+    <linearGradient id="border-glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.4">
+        <animate attributeName="stop-opacity" values="0.2;0.6;0.2" dur="4s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#A855F7" stop-opacity="0.3">
+        <animate attributeName="stop-opacity" values="0.15;0.5;0.15" dur="4s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#F472B6" stop-opacity="0.4">
+        <animate attributeName="stop-opacity" values="0.2;0.6;0.2" dur="4s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+
+    <filter id="dot-glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="outer-glow" x="-3%" y="-3%" width="106%" height="106%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @keyframes dotPulse1 { 0%, 100% { opacity: 0.7; } 50% { opacity: 1; } }
+    @keyframes dotPulse2 { 0%, 100% { opacity: 0.6; } 50% { opacity: 0.9; } }
+    @keyframes dotPulse3 { 0%, 100% { opacity: 0.5; } 50% { opacity: 0.85; } }
+    .cursor { animation: blink 1s step-end infinite; }
+    .dot-r { animation: dotPulse1 2s ease-in-out infinite; }
+    .dot-y { animation: dotPulse2 2s ease-in-out infinite 0.3s; }
+    .dot-g { animation: dotPulse3 2s ease-in-out infinite 0.6s; }
+  </style>
+
+  <rect x="20" y="10" width="810" height="400" rx="14" fill="none" stroke="url(#border-glow)" stroke-width="1.5" filter="url(#outer-glow)"/>
+  <rect x="20" y="10" width="810" height="400" rx="14" fill="url(#term-bg)"/>
+  <rect x="20" y="10" width="810" height="400" rx="14" fill="none" stroke="url(#border-glow)" stroke-width="1"/>
+
+  <rect x="20" y="10" width="810" height="38" rx="14" fill="url(#titlebar)"/>
+  <rect x="20" y="34" width="810" height="14" fill="url(#titlebar)"/>
+  <line x1="20" y1="48" x2="830" y2="48" stroke="#1E293B" stroke-width="0.5"/>
+
+  <circle cx="48" cy="29" r="6.5" fill="#EF4444" class="dot-r" filter="url(#dot-glow)"/>
+  <circle cx="72" cy="29" r="6.5" fill="#EAB308" class="dot-y" filter="url(#dot-glow)"/>
+  <circle cx="96" cy="29" r="6.5" fill="#22C55E" class="dot-g" filter="url(#dot-glow)"/>
+
+  <text x="425" y="34" text-anchor="middle" font-family="'Segoe UI', system-ui, monospace" font-size="12" fill="#64748B" letter-spacing="1">
+    pavinvelan@dev — about-me
+  </text>
+
+  <text x="45" y="82" font-family="'Cascadia Code', 'Fira Code', 'Consolas', monospace" font-size="13.5" fill="#22C55E" opacity="0">
+    <tspan fill="#A855F7">&#x276F;</tspan><tspan fill="#94A3B8"> ~ </tspan><tspan fill="#0EA5E9">whoami</tspan>
+    <animate attributeName="opacity" values="0;1" dur="0.3s" begin="0.3s" fill="freeze"/>
+  </text>
+
+  <text x="45" y="106" font-family="'Cascadia Code', 'Fira Code', 'Consolas', monospace" font-size="13.5" fill="#CBD5E1" opacity="0">
+    Pavinvelan S K — Backend-focused Software Developer
+    <animate attributeName="opacity" values="0;1" dur="0.3s" begin="0.8s" fill="freeze"/>
+  </text>
+
+  <text x="45" y="138" font-family="'Cascadia Code', 'Fira Code', 'Consolas', monospace" font-size="13.5" opacity="0">
+    <tspan fill="#A855F7">&#x276F;</tspan><tspan fill="#94A3B8"> ~ </tspan><tspan fill="#0EA5E9">cat</tspan><tspan fill="#F472B6"> skills.json</tspan>
+    <animate attributeName="opacity" values="0;1" dur="0.3s" begin="1.4s" fill="freeze"/>
+  </text>
+
+  <text x="45" y="162" font-family="'Cascadia Code', 'Fira Code', 'Consolas', monospace" font-size="13" fill="#64748B" opacity="0">
+    {
+    <animate attributeName="opacity" values="0;1" dur="0.3s" begin="1.9s" fill="freeze"/>
+  </text>
+  <text x="65" y="180" font-family="'Cascadia Code', 'Fira Code', 'Consolas', monospace" font-size="12.5" opacity="0">
+    <tspan fill="#0EA5E9">"backend"</tspan><tspan fill="#64748B">: </tspan><tspan fill="#22C55E">"C#, ASP.NET Core, Node.js, Express.js"</tspan>
+    <animate attributeName="opacity" values="0;1" dur="0.3s" begin="2.2s" fill="freeze"/>
+  </text>
+  <text x="65" y="198" font-family="'Cascadia Code', 'Fira Code', 'Consolas', monospace" font-size="12.5" opacity="0">
+    <tspan fill="#0EA5E9">"frontend"</tspan><tspan fill="#64748B">: </tspan><tspan fill="#22C55E">"React.js, HTML5, CSS3"</tspan>
+    <animate attributeName="opacity" values="0;1" dur="0.3s" begin="2.5s" fill="freeze"/>
+  </text>
+  <text x="65" y="216" font-family="'Cascadia Code', 'Fira Code', 'Consolas', monospace" font-size="12.5" opacity="0">
+    <tspan fill="#0EA5E9">"database"</tspan><tspan fill="#64748B">: </tspan><tspan fill="#22C55E">"MySQL, PostgreSQL, MongoDB"</tspan>
+    <animate attributeName="opacity" values="0;1" dur="0.3s" begin="2.8s" fill="freeze"/>
+  </text>
+  <text x="65" y="234" font-family="'Cascadia Code', 'Fira Code', 'Consolas', monospace" font-size="12.5" opacity="0">
+    <tspan fill="#0EA5E9">"iot"</tspan><tspan fill="#64748B">: </tspan><tspan fill="#22C55E">"Raspberry Pi, Sensors, Real-Time Systems"</tspan>
+    <animate attributeName="opacity" values="0;1" dur="0.3s" begin="3.1s" fill="freeze"/>
+  </text>
+  <text x="65" y="252" font-family="'Cascadia Code', 'Fira Code', 'Consolas', monospace" font-size="12.5" opacity="0">
+    <tspan fill="#0EA5E9">"architecture"</tspan><tspan fill="#64748B">: </tspan><tspan fill="#22C55E">"Clean Architecture, MVC, REST APIs"</tspan>
+    <animate attributeName="opacity" values="0;1" dur="0.3s" begin="3.4s" fill="freeze"/>
+  </text>
+  <text x="45" y="270" font-family="'Cascadia Code', 'Fira Code', 'Consolas', monospace" font-size="13" fill="#64748B" opacity="0">
+    }
+    <animate attributeName="opacity" values="0;1" dur="0.3s" begin="3.7s" fill="freeze"/>
+  </text>
+
+  <text x="45" y="302" font-family="'Cascadia Code', 'Fira Code', 'Consolas', monospace" font-size="13.5" opacity="0">
+    <tspan fill="#A855F7">&#x276F;</tspan><tspan fill="#94A3B8"> ~ </tspan><tspan fill="#0EA5E9">echo</tspan><tspan fill="#CBD5E1"> $INTERESTS</tspan>
+    <animate attributeName="opacity" values="0;1" dur="0.3s" begin="4.2s" fill="freeze"/>
+  </text>
+
+  <text x="45" y="326" font-family="'Cascadia Code', 'Fira Code', 'Consolas', monospace" font-size="13" fill="#F472B6" opacity="0">
+    Machine Learning · Deep Learning · LLMs · Data Science
+    <animate attributeName="opacity" values="0;1" dur="0.3s" begin="4.7s" fill="freeze"/>
+  </text>
+
+  <text x="45" y="358" font-family="'Cascadia Code', 'Fira Code', 'Consolas', monospace" font-size="13.5" opacity="0">
+    <tspan fill="#A855F7">&#x276F;</tspan><tspan fill="#94A3B8"> ~ </tspan><tspan fill="#0EA5E9">echo</tspan><tspan fill="#CBD5E1"> $MOTTO</tspan>
+    <animate attributeName="opacity" values="0;1" dur="0.3s" begin="5.2s" fill="freeze"/>
+  </text>
+
+  <text x="45" y="382" font-family="'Cascadia Code', 'Fira Code', 'Consolas', monospace" font-size="13.5" opacity="0">
+    <tspan fill="#22C55E">"Building real-time full-stack applications"</tspan>
+    <animate attributeName="opacity" values="0;1" dur="0.3s" begin="5.7s" fill="freeze"/>
+  </text>
+
+  <rect x="438" y="370" width="8" height="16" fill="#0EA5E9" opacity="0">
+    <animate attributeName="opacity" values="0;0;1" dur="6s" fill="freeze"/>
+    <animate attributeName="opacity" values="1;0" dur="1s" begin="6s" repeatCount="indefinite"/>
+  </rect>
+
+  <rect x="814" y="52" width="4" height="355" rx="2" fill="#1E293B" opacity="0.4"/>
+  <rect x="814" y="55" width="4" height="80" rx="2" fill="#334155" opacity="0.6">
+    <animate attributeName="y" values="55;55;320;320" dur="6s" fill="freeze"/>
+    <animate attributeName="height" values="200;200;80;80" dur="6s" fill="freeze"/>
+  </rect>
+</svg>\n

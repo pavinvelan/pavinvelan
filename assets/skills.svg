@@ -1,0 +1,310 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 480" width="100%">
+  <defs>
+    <linearGradient id="sk-bg" x1="0" y1="0" x2="860" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#020617"/>
+      <stop offset="50%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#020617"/>
+    </linearGradient>
+
+    <linearGradient id="sk-holo" gradientUnits="userSpaceOnUse" x1="200" y1="0" x2="660" y2="0">
+      <stop offset="0%" stop-color="#0EA5E9">
+        <animate attributeName="stop-color" values="#0EA5E9;#A855F7;#F472B6;#22C55E;#0EA5E9" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="33%" stop-color="#A855F7">
+        <animate attributeName="stop-color" values="#A855F7;#F472B6;#22C55E;#0EA5E9;#A855F7" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="66%" stop-color="#F472B6">
+        <animate attributeName="stop-color" values="#F472B6;#22C55E;#0EA5E9;#A855F7;#F472B6" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#22C55E">
+        <animate attributeName="stop-color" values="#22C55E;#0EA5E9;#A855F7;#F472B6;#22C55E" dur="6s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+
+    <linearGradient id="card-cyan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.2"/>
+    </linearGradient>
+    <linearGradient id="card-purple" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#C084FC" stop-opacity="0.2"/>
+    </linearGradient>
+    <linearGradient id="card-pink" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F472B6" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#FB7185" stop-opacity="0.2"/>
+    </linearGradient>
+    <linearGradient id="card-green" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22C55E" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#4ADE80" stop-opacity="0.2"/>
+    </linearGradient>
+    <linearGradient id="card-amber" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#FBBF24" stop-opacity="0.2"/>
+    </linearGradient>
+    <linearGradient id="card-indigo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.2"/>
+    </linearGradient>
+
+    <pattern id="sk-grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#1E293B" stroke-width="0.3"/>
+    </pattern>
+
+    <filter id="sk-glow" x="-10%" y="-20%" width="120%" height="140%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="card-glow" x="-5%" y="-5%" width="110%" height="110%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="sk-particle" x="-200%" y="-200%" width="500%" height="500%">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    @keyframes bgPulse { 0%, 100% { opacity: 0.03; } 50% { opacity: 0.08; } }
+    @keyframes cardPulse { 0%, 100% { stroke-opacity: 0.3; } 50% { stroke-opacity: 0.7; } }
+    @keyframes dotBlink { 0%, 100% { opacity: 0.4; } 50% { opacity: 1; } }
+    .sk-bg-orb { animation: bgPulse 7s ease-in-out infinite; }
+    .card-anim { animation: cardPulse 4s ease-in-out infinite; }
+    .dot-anim { animation: dotBlink 2.5s ease-in-out infinite; }
+  </style>
+
+  <rect width="860" height="480" fill="url(#sk-bg)"/>
+  <rect width="860" height="480" fill="url(#sk-grid)" opacity="0.4"/>
+
+  <circle cx="120" cy="80" r="110" fill="#0EA5E9" opacity="0.04" class="sk-bg-orb"/>
+  <circle cx="740" cy="400" r="120" fill="#A855F7" opacity="0.04" class="sk-bg-orb" style="animation-delay:-3s"/>
+  <circle cx="430" cy="240" r="140" fill="#F472B6" opacity="0.03" class="sk-bg-orb" style="animation-delay:-5s"/>
+  <circle cx="200" cy="420" r="90" fill="#22C55E" opacity="0.03" class="sk-bg-orb" style="animation-delay:-2s"/>
+
+  <circle cx="50" cy="30" r="1.5" fill="#0EA5E9" opacity="0.4" filter="url(#sk-particle)">
+    <animate attributeName="cy" values="30;20;30" dur="5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="810" cy="50" r="1.5" fill="#A855F7" opacity="0.3" filter="url(#sk-particle)">
+    <animate attributeName="cy" values="50;40;50" dur="6s" repeatCount="indefinite"/>
+  </circle>
+
+  <text x="430" y="36" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="22" font-weight="700" fill="url(#sk-holo)" filter="url(#sk-glow)">
+    Tech Stack &amp; Skills
+  </text>
+  <line x1="320" y1="46" x2="540" y2="46" stroke="url(#sk-holo)" stroke-width="0.8" opacity="0.5"/>
+
+  <!-- LANGUAGES -->
+  <g transform="translate(30, 65)">
+    <rect width="250" height="185" rx="12" fill="#0B1329" fill-opacity="0.75" stroke="url(#card-cyan)" stroke-width="1.2" class="card-anim" filter="url(#card-glow)"/>
+    <circle cx="236" cy="18" r="2.5" fill="#0EA5E9" class="dot-anim"/>
+    <text x="18" y="26" font-family="'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="700" fill="#0EA5E9" letter-spacing="1.5">💻 LANGUAGES</text>
+    <line x1="18" y1="36" x2="232" y2="36" stroke="#1E293B" stroke-width="0.8"/>
+
+    <rect x="18" y="48" width="98" height="26" rx="6" fill="#0EA5E9" fill-opacity="0.08" stroke="#0EA5E9" stroke-width="0.6"/>
+    <circle cx="28" cy="61" r="2.5" fill="#22C55E"/>
+    <text x="36" y="65" font-family="'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">C# (.NET)</text>
+
+    <rect x="124" y="48" width="108" height="26" rx="6" fill="#0EA5E9" fill-opacity="0.08" stroke="#0EA5E9" stroke-width="0.6"/>
+    <circle cx="134" cy="61" r="2.5" fill="#38BDF8"/>
+    <text x="142" y="65" font-family="'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">Python</text>
+
+    <rect x="18" y="82" width="102" height="26" rx="6" fill="#0EA5E9" fill-opacity="0.08" stroke="#0EA5E9" stroke-width="0.6"/>
+    <circle cx="28" cy="95" r="2.5" fill="#FACC15"/>
+    <text x="36" y="99" font-family="'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">JavaScript</text>
+
+    <rect x="128" y="82" width="104" height="26" rx="6" fill="#0EA5E9" fill-opacity="0.08" stroke="#0EA5E9" stroke-width="0.6"/>
+    <circle cx="138" cy="95" r="2.5" fill="#FB923C"/>
+    <text x="146" y="99" font-family="'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">Core Java</text>
+
+    <rect x="18" y="116" width="98" height="26" rx="6" fill="#0EA5E9" fill-opacity="0.08" stroke="#0EA5E9" stroke-width="0.6"/>
+    <circle cx="28" cy="129" r="2.5" fill="#0EA5E9"/>
+    <text x="36" y="133" font-family="'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">SQL</text>
+
+    <rect x="124" y="116" width="108" height="26" rx="6" fill="#0EA5E9" fill-opacity="0.08" stroke="#0EA5E9" stroke-width="0.6"/>
+    <circle cx="134" cy="129" r="2.5" fill="#A855F7"/>
+    <text x="142" y="133" font-family="'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">OOP / SOLID</text>
+
+    <text x="18" y="165" font-family="'Segoe UI', system-ui, sans-serif" font-size="9.5" fill="#64748B">⚡ Type-Safe · Asynchronous · Modular</text>
+  </g>
+
+  <!-- BACKEND -->
+  <g transform="translate(305, 65)">
+    <rect width="250" height="185" rx="12" fill="#0B1329" fill-opacity="0.75" stroke="url(#card-purple)" stroke-width="1.2" class="card-anim" filter="url(#card-glow)"/>
+    <circle cx="236" cy="18" r="2.5" fill="#A855F7" class="dot-anim" style="animation-delay:0.5s"/>
+    <text x="18" y="26" font-family="'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="700" fill="#A855F7" letter-spacing="1.5">⚙️ BACKEND &amp; ARCH</text>
+    <line x1="18" y1="36" x2="232" y2="36" stroke="#1E293B" stroke-width="0.8"/>
+
+    <rect x="18" y="48" width="112" height="26" rx="6" fill="#A855F7" fill-opacity="0.08" stroke="#A855F7" stroke-width="0.6"/>
+    <circle cx="28" cy="61" r="2.5" fill="#A855F7"/>
+    <text x="36" y="65" font-family="'Segoe UI', system-ui, sans-serif" font-size="11" font-weight="600" fill="#E2E8F0">ASP.NET Core</text>
+
+    <rect x="138" y="48" width="94" height="26" rx="6" fill="#A855F7" fill-opacity="0.08" stroke="#A855F7" stroke-width="0.6"/>
+    <circle cx="148" cy="61" r="2.5" fill="#22C55E"/>
+    <text x="156" y="65" font-family="'Segoe UI', system-ui, sans-serif" font-size="11" font-weight="600" fill="#E2E8F0">Node.js</text>
+
+    <rect x="18" y="82" width="96" height="26" rx="6" fill="#A855F7" fill-opacity="0.08" stroke="#A855F7" stroke-width="0.6"/>
+    <circle cx="28" cy="95" r="2.5" fill="#CBD5E1"/>
+    <text x="36" y="99" font-family="'Segoe UI', system-ui, sans-serif" font-size="11" font-weight="600" fill="#E2E8F0">Express.js</text>
+
+    <rect x="122" y="82" width="110" height="26" rx="6" fill="#A855F7" fill-opacity="0.08" stroke="#A855F7" stroke-width="0.6"/>
+    <circle cx="132" cy="95" r="2.5" fill="#C084FC"/>
+    <text x="140" y="99" font-family="'Segoe UI', system-ui, sans-serif" font-size="11" font-weight="600" fill="#E2E8F0">Entity Frmk Core</text>
+
+    <rect x="18" y="116" width="116" height="26" rx="6" fill="#A855F7" fill-opacity="0.08" stroke="#A855F7" stroke-width="0.6"/>
+    <circle cx="28" cy="129" r="2.5" fill="#38BDF8"/>
+    <text x="36" y="133" font-family="'Segoe UI', system-ui, sans-serif" font-size="11" font-weight="600" fill="#E2E8F0">Clean Architecture</text>
+
+    <rect x="142" y="116" width="90" height="26" rx="6" fill="#A855F7" fill-opacity="0.08" stroke="#A855F7" stroke-width="0.6"/>
+    <circle cx="152" cy="129" r="2.5" fill="#34D399"/>
+    <text x="160" y="133" font-family="'Segoe UI', system-ui, sans-serif" font-size="11" font-weight="600" fill="#E2E8F0">REST APIs</text>
+
+    <text x="18" y="165" font-family="'Segoe UI', system-ui, sans-serif" font-size="9.5" fill="#64748B">⚡ Scalable · MVC · Domain-Driven</text>
+  </g>
+
+  <!-- FRONTEND -->
+  <g transform="translate(580, 65)">
+    <rect width="250" height="185" rx="12" fill="#0B1329" fill-opacity="0.75" stroke="url(#card-pink)" stroke-width="1.2" class="card-anim" filter="url(#card-glow)"/>
+    <circle cx="236" cy="18" r="2.5" fill="#F472B6" class="dot-anim" style="animation-delay:1s"/>
+    <text x="18" y="26" font-family="'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="700" fill="#F472B6" letter-spacing="1.5">🎨 FRONTEND &amp; UI</text>
+    <line x1="18" y1="36" x2="232" y2="36" stroke="#1E293B" stroke-width="0.8"/>
+
+    <rect x="18" y="48" width="102" height="26" rx="6" fill="#F472B6" fill-opacity="0.08" stroke="#F472B6" stroke-width="0.6"/>
+    <circle cx="28" cy="61" r="2.5" fill="#61DAFB"/>
+    <text x="36" y="65" font-family="'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">React.js</text>
+
+    <rect x="128" y="48" width="104" height="26" rx="6" fill="#F472B6" fill-opacity="0.08" stroke="#F472B6" stroke-width="0.6"/>
+    <circle cx="138" cy="61" r="2.5" fill="#EA580C"/>
+    <text x="146" y="65" font-family="'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">HTML5</text>
+
+    <rect x="18" y="82" width="98" height="26" rx="6" fill="#F472B6" fill-opacity="0.08" stroke="#F472B6" stroke-width="0.6"/>
+    <circle cx="28" cy="95" r="2.5" fill="#38BDF8"/>
+    <text x="36" y="99" font-family="'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">CSS3</text>
+
+    <rect x="124" y="82" width="108" height="26" rx="6" fill="#F472B6" fill-opacity="0.08" stroke="#F472B6" stroke-width="0.6"/>
+    <circle cx="134" cy="95" r="2.5" fill="#0284C7"/>
+    <text x="142" y="99" font-family="'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">Flutter (Mobile)</text>
+
+    <rect x="18" y="116" width="112" height="26" rx="6" fill="#F472B6" fill-opacity="0.08" stroke="#F472B6" stroke-width="0.6"/>
+    <circle cx="28" cy="129" r="2.5" fill="#F472B6"/>
+    <text x="36" y="133" font-family="'Segoe UI', system-ui, sans-serif" font-size="11" font-weight="600" fill="#E2E8F0">Responsive UI</text>
+
+    <rect x="138" y="116" width="94" height="26" rx="6" fill="#F472B6" fill-opacity="0.08" stroke="#F472B6" stroke-width="0.6"/>
+    <circle cx="148" cy="129" r="2.5" fill="#A855F7"/>
+    <text x="156" y="133" font-family="'Segoe UI', system-ui, sans-serif" font-size="11" font-weight="600" fill="#E2E8F0">State Mgmt</text>
+
+    <text x="18" y="165" font-family="'Segoe UI', system-ui, sans-serif" font-size="9.5" fill="#64748B">⚡ Modern · Interactive · Mobile-Ready</text>
+  </g>
+
+  <!-- DATABASES -->
+  <g transform="translate(30, 268)">
+    <rect width="250" height="185" rx="12" fill="#0B1329" fill-opacity="0.75" stroke="url(#card-green)" stroke-width="1.2" class="card-anim" filter="url(#card-glow)"/>
+    <circle cx="236" cy="18" r="2.5" fill="#22C55E" class="dot-anim" style="animation-delay:1.5s"/>
+    <text x="18" y="26" font-family="'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="700" fill="#22C55E" letter-spacing="1.5">🗄️ DATABASES</text>
+    <line x1="18" y1="36" x2="232" y2="36" stroke="#1E293B" stroke-width="0.8"/>
+
+    <rect x="18" y="48" width="102" height="26" rx="6" fill="#22C55E" fill-opacity="0.08" stroke="#22C55E" stroke-width="0.6"/>
+    <circle cx="28" cy="61" r="2.5" fill="#38BDF8"/>
+    <text x="36" y="65" font-family="'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">PostgreSQL</text>
+
+    <rect x="128" y="48" width="104" height="26" rx="6" fill="#22C55E" fill-opacity="0.08" stroke="#22C55E" stroke-width="0.6"/>
+    <circle cx="138" cy="61" r="2.5" fill="#0284C7"/>
+    <text x="146" y="65" font-family="'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">MySQL</text>
+
+    <rect x="18" y="82" width="102" height="26" rx="6" fill="#22C55E" fill-opacity="0.08" stroke="#22C55E" stroke-width="0.6"/>
+    <circle cx="28" cy="95" r="2.5" fill="#22C55E"/>
+    <text x="36" y="99" font-family="'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">MongoDB</text>
+
+    <rect x="128" y="82" width="104" height="26" rx="6" fill="#22C55E" fill-opacity="0.08" stroke="#22C55E" stroke-width="0.6"/>
+    <circle cx="138" cy="95" r="2.5" fill="#34D399"/>
+    <text x="146" y="99" font-family="'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">Query Optim.</text>
+
+    <rect x="18" y="116" width="112" height="26" rx="6" fill="#22C55E" fill-opacity="0.08" stroke="#22C55E" stroke-width="0.6"/>
+    <circle cx="28" cy="129" r="2.5" fill="#A7F3D0"/>
+    <text x="36" y="133" font-family="'Segoe UI', system-ui, sans-serif" font-size="11" font-weight="600" fill="#E2E8F0">Schema Design</text>
+
+    <rect x="138" y="116" width="94" height="26" rx="6" fill="#22C55E" fill-opacity="0.08" stroke="#22C55E" stroke-width="0.6"/>
+    <circle cx="148" cy="129" r="2.5" fill="#4ADE80"/>
+    <text x="156" y="133" font-family="'Segoe UI', system-ui, sans-serif" font-size="11" font-weight="600" fill="#E2E8F0">Migrations</text>
+
+    <text x="18" y="165" font-family="'Segoe UI', system-ui, sans-serif" font-size="9.5" fill="#64748B">⚡ Relational · NoSQL · Real-Time Data</text>
+  </g>
+
+  <!-- AI & IOT -->
+  <g transform="translate(305, 268)">
+    <rect width="250" height="185" rx="12" fill="#0B1329" fill-opacity="0.75" stroke="url(#card-amber)" stroke-width="1.2" class="card-anim" filter="url(#card-glow)"/>
+    <circle cx="236" cy="18" r="2.5" fill="#F59E0B" class="dot-anim" style="animation-delay:2s"/>
+    <text x="18" y="26" font-family="'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="700" fill="#F59E0B" letter-spacing="1.5">🤖 AI &amp; IOT SYSTEMS</text>
+    <line x1="18" y1="36" x2="232" y2="36" stroke="#1E293B" stroke-width="0.8"/>
+
+    <rect x="18" y="48" width="118" height="26" rx="6" fill="#F59E0B" fill-opacity="0.08" stroke="#F59E0B" stroke-width="0.6"/>
+    <circle cx="28" cy="61" r="2.5" fill="#F59E0B"/>
+    <text x="36" y="65" font-family="'Segoe UI', system-ui, sans-serif" font-size="11" font-weight="600" fill="#E2E8F0">Machine Learning</text>
+
+    <rect x="144" y="48" width="88" height="26" rx="6" fill="#F59E0B" fill-opacity="0.08" stroke="#F59E0B" stroke-width="0.6"/>
+    <circle cx="154" cy="61" r="2.5" fill="#FB923C"/>
+    <text x="162" y="65" font-family="'Segoe UI', system-ui, sans-serif" font-size="11" font-weight="600" fill="#E2E8F0">Deep Learn</text>
+
+    <rect x="18" y="82" width="102" height="26" rx="6" fill="#F59E0B" fill-opacity="0.08" stroke="#F59E0B" stroke-width="0.6"/>
+    <circle cx="28" cy="95" r="2.5" fill="#EF4444"/>
+    <text x="36" y="99" font-family="'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">Raspberry Pi</text>
+
+    <rect x="128" y="82" width="104" height="26" rx="6" fill="#F59E0B" fill-opacity="0.08" stroke="#F59E0B" stroke-width="0.6"/>
+    <circle cx="138" cy="95" r="2.5" fill="#38BDF8"/>
+    <text x="146" y="99" font-family="'Segoe UI', system-ui, sans-serif" font-size="11" font-weight="600" fill="#E2E8F0">Sensors / IoT</text>
+
+    <rect x="18" y="116" width="108" height="26" rx="6" fill="#F59E0B" fill-opacity="0.08" stroke="#F59E0B" stroke-width="0.6"/>
+    <circle cx="28" cy="129" r="2.5" fill="#C084FC"/>
+    <text x="36" y="133" font-family="'Segoe UI', system-ui, sans-serif" font-size="11" font-weight="600" fill="#E2E8F0">LLMs &amp; Ollama</text>
+
+    <rect x="134" y="116" width="98" height="26" rx="6" fill="#F59E0B" fill-opacity="0.08" stroke="#F59E0B" stroke-width="0.6"/>
+    <circle cx="144" cy="129" r="2.5" fill="#FBBF24"/>
+    <text x="152" y="133" font-family="'Segoe UI', system-ui, sans-serif" font-size="11" font-weight="600" fill="#E2E8F0">Signal / Audio</text>
+
+    <text x="18" y="165" font-family="'Segoe UI', system-ui, sans-serif" font-size="9.5" fill="#64748B">⚡ Edge Intelligence · Automation · IIoT</text>
+  </g>
+
+  <!-- TOOLS -->
+  <g transform="translate(580, 268)">
+    <rect width="250" height="185" rx="12" fill="#0B1329" fill-opacity="0.75" stroke="url(#card-indigo)" stroke-width="1.2" class="card-anim" filter="url(#card-glow)"/>
+    <circle cx="236" cy="18" r="2.5" fill="#6366F1" class="dot-anim" style="animation-delay:2.5s"/>
+    <text x="18" y="26" font-family="'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="700" fill="#6366F1" letter-spacing="1.5">🧰 TOOLS &amp; PLATFORMS</text>
+    <line x1="18" y1="36" x2="232" y2="36" stroke="#1E293B" stroke-width="0.8"/>
+
+    <rect x="18" y="48" width="102" height="26" rx="6" fill="#6366F1" fill-opacity="0.08" stroke="#6366F1" stroke-width="0.6"/>
+    <circle cx="28" cy="61" r="2.5" fill="#CBD5E1"/>
+    <text x="36" y="65" font-family="'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">Git / GitHub</text>
+
+    <rect x="128" y="48" width="104" height="26" rx="6" fill="#6366F1" fill-opacity="0.08" stroke="#6366F1" stroke-width="0.6"/>
+    <circle cx="138" cy="61" r="2.5" fill="#38BDF8"/>
+    <text x="146" y="65" font-family="'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">Docker</text>
+
+    <rect x="18" y="82" width="108" height="26" rx="6" fill="#6366F1" fill-opacity="0.08" stroke="#6366F1" stroke-width="0.6"/>
+    <circle cx="28" cy="95" r="2.5" fill="#0EA5E9"/>
+    <text x="36" y="99" font-family="'Segoe UI', system-ui, sans-serif" font-size="11" font-weight="600" fill="#E2E8F0">VS Code / Studio</text>
+
+    <rect x="134" y="82" width="98" height="26" rx="6" fill="#6366F1" fill-opacity="0.08" stroke="#6366F1" stroke-width="0.6"/>
+    <circle cx="144" cy="95" r="2.5" fill="#84CC16"/>
+    <text x="152" y="99" font-family="'Segoe UI', system-ui, sans-serif" font-size="11" font-weight="600" fill="#E2E8F0">Swagger / API</text>
+
+    <rect x="18" y="116" width="102" height="26" rx="6" fill="#6366F1" fill-opacity="0.08" stroke="#6366F1" stroke-width="0.6"/>
+    <circle cx="28" cy="129" r="2.5" fill="#FACC15"/>
+    <text x="36" y="133" font-family="'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">Linux / CLI</text>
+
+    <rect x="128" y="116" width="104" height="26" rx="6" fill="#6366F1" fill-opacity="0.08" stroke="#6366F1" stroke-width="0.6"/>
+    <circle cx="138" cy="129" r="2.5" fill="#818CF8"/>
+    <text x="146" y="133" font-family="'Segoe UI', system-ui, sans-serif" font-size="11" font-weight="600" fill="#E2E8F0">DevOps Basics</text>
+
+    <text x="18" y="165" font-family="'Segoe UI', system-ui, sans-serif" font-size="9.5" fill="#64748B">⚡ Version Control · Containerization · CI</text>
+  </g>
+</svg>\n
