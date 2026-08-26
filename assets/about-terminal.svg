@@ -115,10 +115,7 @@
     <animate attributeName="opacity" values="0;1" dur="0.3s" begin="4.2s" fill="freeze"/>
   </text>
 
-  <text x="45" y="326" font-family="'Cascadia Code', 'Fira Code', 'Consolas', monospace" font-size="13" fill="#F472B6" opacity="0">
-    Machine Learning · Deep Learning · LLMs · Data Science
-    <animate attributeName="opacity" values="0;1" dur="0.3s" begin="4.7s" fill="freeze"/>
-  </text>
+  <text x="45" y="326" font-family="'Cascadia Code', 'Fira Code', 'Consolas', monospace" font-size="12" fill="#F472B6" opacity="0">Full-Stack Development · Machine Learning · Deep Learning · LLMs · Data Analysis<animate attributeName="opacity" values="0;1" dur="0.3s" begin="4.7s" fill="freeze"/></text>
 
   <text x="45" y="358" font-family="'Cascadia Code', 'Fira Code', 'Consolas', monospace" font-size="13.5" opacity="0">
     <tspan fill="#A855F7">&#x276F;</tspan><tspan fill="#94A3B8"> ~ </tspan><tspan fill="#0EA5E9">echo</tspan><tspan fill="#CBD5E1"> $MOTTO</tspan>

@@ -205,10 +205,7 @@
     <animate attributeName="opacity" values="0;1" dur="1s" begin="0.3s" fill="freeze"/>
   </text>
 
-  <text x="450" y="190" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="15" fill="#94A3B8" letter-spacing="2.5" font-weight="300">
-    Software Developer  ·  Full-Stack  ·  IoT  ·  AI
-    <animate attributeName="opacity" values="0;0;1" dur="1.5s" fill="freeze"/>
-  </text>
+  <text x="450" y="190" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="15" fill="#94A3B8" letter-spacing="2.5" font-weight="300">Software Developer  ·  Full-Stack  ·  AI &amp; Data Analysis<animate attributeName="opacity" values="0;0;1" dur="1.5s" fill="freeze"/></text>
 
   <line x1="340" y1="205" x2="560" y2="205" stroke="url(#card-border)" stroke-width="0.8" opacity="0">
     <animate attributeName="opacity" values="0;0;0.5" dur="2s" fill="freeze"/>
