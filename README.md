@@ -6,7 +6,7 @@
 
 <div align="center">
 
-<img src="./assets/header.svg" alt="Pavinvelan S K — Software Developer | Full-Stack | IoT | AI" width="100%"/>
+<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/header.svg" alt="Pavinvelan S K — Software Developer | Full-Stack | IoT | AI" width="100%"/>
 
 <br>
 
@@ -32,19 +32,19 @@
 
 <!-- ================= ANIMATED DIVIDER ================= -->
 
-<img src="./assets/divider.svg" width="100%"/>
+<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/divider.svg" width="100%"/>
 
 <!-- ================= ABOUT ME — TERMINAL STYLE ================= -->
 
 <div align="center">
 
-<img src="./assets/about-terminal.svg" alt="About Me — Terminal" width="100%"/>
+<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/about-terminal.svg" alt="About Me — Terminal" width="100%"/>
 
 </div>
 
 <!-- ================= ANIMATED DIVIDER ================= -->
 
-<img src="./assets/divider.svg" width="100%"/>
+<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/divider.svg" width="100%"/>
 
 <!-- ================= WHAT I DO ================= -->
 
@@ -91,13 +91,13 @@
 
 <!-- ================= ANIMATED DIVIDER ================= -->
 
-<img src="./assets/divider.svg" width="100%"/>
+<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/divider.svg" width="100%"/>
 
 <!-- ================= TECH STACK & SKILLS ================= -->
 
 <div align="center">
 
-<img src="./assets/skills.svg" alt="Tech Stack & Skills" width="100%"/>
+<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/skills.svg" alt="Tech Stack & Skills" width="100%"/>
 
 </div>
 
@@ -125,7 +125,7 @@
 
 <!-- ================= ANIMATED DIVIDER ================= -->
 
-<img src="./assets/divider.svg" width="100%"/>
+<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/divider.svg" width="100%"/>
 
 <!-- ================= EXPERIENCE ================= -->
 
@@ -143,7 +143,7 @@
 
 #### 🔹 Software Developer Trainee
 
-**NavaNala Technologies Pvt. Ltd.**
+**NavaNala Technologies Pvt. Ltd.**  
 📍 Perundurai, Erode, Tamil Nadu &nbsp; | &nbsp; 📅 **Jul 2026 – Present**
 
 - ⚛️ Developing full-stack applications using **React.js, C# and ASP.NET Core**
@@ -158,7 +158,7 @@
 
 #### 🔹 Software Developer Intern
 
-**Cube AI Solutions Tech Pvt. Ltd.**
+**Cube AI Solutions Tech Pvt. Ltd.**  
 📍 Erode, Tamil Nadu &nbsp; | &nbsp; 📅 **Jan 2026 – Apr 2026**
 
 - ⚛️ Built real-time full-stack applications using **React.js and Express.js**
@@ -172,34 +172,34 @@
 
 <!-- ================= ANIMATED DIVIDER ================= -->
 
-<img src="./assets/divider.svg" width="100%"/>
+<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/divider.svg" width="100%"/>
 
 <!-- ================= FEATURED PROJECTS ================= -->
 
 <div align="center">
 
-<img src="./assets/projects-header.svg" alt="Featured Projects" width="100%"/>
+<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/projects-header.svg" alt="Featured Projects" width="100%"/>
 
 <br><br>
 
 <!-- Project 1 -->
-<img src="./assets/project-card-1.svg" alt="Smart Poultry Farm Automation" width="100%"/>
+<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/project-card-1.svg" alt="Smart Poultry Farm Automation" width="100%"/>
 
 <br><br>
 
 <!-- Project 2 -->
-<img src="./assets/project-card-2.svg" alt="Ambulance Siren Detection & Smart Traffic Control" width="100%"/>
+<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/project-card-2.svg" alt="Ambulance Siren Detection & Smart Traffic Control" width="100%"/>
 
 <br><br>
 
 <!-- Project 3 -->
-<img src="./assets/project-card-3.svg" alt="Vehicle Underbody & Blindspot Monitoring" width="100%"/>
+<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/project-card-3.svg" alt="Vehicle Underbody & Blindspot Monitoring" width="100%"/>
 
 </div>
 
 <!-- ================= ANIMATED DIVIDER ================= -->
 
-<img src="./assets/divider.svg" width="100%"/>
+<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/divider.svg" width="100%"/>
 
 <!-- ================= EDUCATION ================= -->
 
@@ -234,7 +234,7 @@ Kongu Matric Hr. Sec. School<br>
 
 <!-- ================= ANIMATED DIVIDER ================= -->
 
-<img src="./assets/divider.svg" width="100%"/>
+<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/divider.svg" width="100%"/>
 
 <!-- ================= COURSES ================= -->
 
@@ -256,13 +256,13 @@ Kongu Matric Hr. Sec. School<br>
 
 <!-- ================= ANIMATED DIVIDER ================= -->
 
-<img src="./assets/divider.svg" width="100%"/>
+<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/divider.svg" width="100%"/>
 
 <!-- ================= GITHUB STATS ================= -->
 
 <div align="center">
 
-<img src="./assets/stats-header.svg" alt="GitHub Insights" width="100%"/>
+<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/stats-header.svg" alt="GitHub Insights" width="100%"/>
 
 <br><br>
 
@@ -278,7 +278,7 @@ Kongu Matric Hr. Sec. School<br>
 
 <!-- ================= ANIMATED DIVIDER ================= -->
 
-<img src="./assets/divider.svg" width="100%"/>
+<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/divider.svg" width="100%"/>
 
 <!-- ================= CONTRIBUTION ACTIVITY ================= -->
 
@@ -294,7 +294,7 @@ Kongu Matric Hr. Sec. School<br>
 
 <!-- ================= ANIMATED DIVIDER ================= -->
 
-<img src="./assets/divider.svg" width="100%"/>
+<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/divider.svg" width="100%"/>
 
 <!-- ================= CONNECT ================= -->
 
@@ -318,7 +318,7 @@ Kongu Matric Hr. Sec. School<br>
 
 <div align="center">
 
-<img src="./assets/footer.svg" alt="Build. Learn. Ship. Repeat." width="100%"/>
+<img src="https://raw.githubusercontent.com/pavinvelan/pavinvelan/main/assets/footer.svg" alt="Build. Learn. Ship. Repeat." width="100%"/>
 
 </div>
 
